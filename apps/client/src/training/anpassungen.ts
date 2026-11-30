@@ -27,6 +27,7 @@ export const anpassungen: Record<string, Felder> = {
       da: "Tryk først på en sort kugle i dit bo og derefter på dit startfelt. 1'eren er allerede valgt, fordi det er dit eneste spilbare kort.",
       tr: 'Önce yuvandaki siyah bir bilyeye, sonra çıkış alanına dokun. 1 zaten seçili, çünkü oynanabilir tek kartın o.',
       pt: 'Primeiro toque numa bolinha preta da sua base e depois no seu espaço de saída. O 1 já está selecionado, porque é a sua única carta jogável.',
+      ja: 'まず待機エリアの黒いコマをタップし、次に自分のスタート地点をタップします。出せるカードは1だけなので、1はすでに選ばれています。',
     },
   },
   s_a02: {
@@ -44,6 +45,7 @@ export const anpassungen: Record<string, Felder> = {
       da: "13'eren er også et åbningskort! Tryk først på en sort kugle i dit bo og derefter på dit startfelt.",
       tr: '13 de bir çıkış kartıdır! Önce yuvandaki siyah bir bilyeye, sonra çıkış alanına dokun.',
       pt: 'O 13 também é uma carta de saída! Primeiro toque numa bolinha preta da sua base e depois no seu espaço de saída.',
+      ja: '13もコマを出すためのカードです！まず待機エリアの黒いコマをタップし、次に自分のスタート地点をタップします。',
     },
   },
   s_a09: {
@@ -61,6 +63,7 @@ export const anpassungen: Record<string, Felder> = {
       da: 'Alle dine kugler er i boet, og du har hverken 1 eller 13, så du kan kun kaste. Tryk på et valgfrit kort og derefter på den røde knap »Kast kortet«.',
       tr: 'Tüm bilyelerin yuvada ve elinde 1 ya da 13 yok, yani yalnızca kart atabilirsin. Herhangi bir karta, sonra kırmızı “Kartı at” düğmesine dokun.',
       pt: 'Todas as bolinhas estão na base e você não tem 1 nem 13, então só resta descartar. Toque em qualquer carta e depois no botão vermelho „Descartar“.',
+      ja: 'コマは全部待機エリアにあり、1も13もないので、カードを捨てるしかありません。好きなカードをタップしてから、赤い「カードを捨てる」ボタンをタップします。',
     },
   },
   s_a03: {
@@ -78,6 +81,7 @@ export const anpassungen: Record<string, Felder> = {
       da: 'Tryk på et normalt kort, så på din sorte kugle og derefter på projektionen på brættet, altså feltet hvor kuglen ville lande. Normale kort rykker præcis deres talværdi.',
       tr: 'Bir normal karta, sonra siyah bilyene, ardından tahtadaki projeksiyona, yani bilyenin varacağı alana dokun. Normal kartlar tam olarak sayı değerleri kadar ilerler.',
       pt: 'Toque numa carta normal, depois na sua bolinha preta e em seguida na projeção no tabuleiro, ou seja, o espaço onde a bolinha cairia. As cartas normais andam exatamente o seu valor.',
+      ja: '通常カードをタップし、次に黒いコマ、そして盤上の移動先（コマが止まるマス）をタップします。通常カードはちょうど書かれた数だけ進みます。',
     },
   },
   s_a03c: {
@@ -95,6 +99,7 @@ export const anpassungen: Record<string, Felder> = {
       da: 'Tryk på et kort, så på en af dine sorte kugler på brættet og derefter på den hvide projektion, altså feltet, kuglen ville rykke til.',
       tr: 'Bir karta, sonra tahtadaki siyah bilyelerinden birine, ardından beyaz projeksiyona, yani bilyenin gideceği alana dokun.',
       pt: 'Toque numa carta, depois numa das suas bolinhas pretas no tabuleiro e em seguida na projeção branca, ou seja, o espaço para onde a bolinha andaria.',
+      ja: 'カードをタップし、次に盤上の黒いコマのどれか、そして白い移動先（コマが進むマス）をタップします。',
     },
   },
   s_a07: {
@@ -112,6 +117,7 @@ export const anpassungen: Record<string, Felder> = {
       da: "Du har allerede en kugle på felt 5. Tryk på 1'eren, så på en sort kugle i dit bo og derefter på den hvide projektion på dit startfelt.",
       tr: "Zaten 5. alanda bir bilyen var. 1'e, sonra yuvandaki siyah bir bilyeye, ardından çıkış alanındaki beyaz projeksiyona dokun.",
       pt: 'Você já tem uma bolinha no espaço 5. Toque no 1, depois numa bolinha preta da sua base e em seguida na projeção branca no seu espaço de saída.',
+      ja: 'すでに5マス目にコマがあります。1をタップし、次に待機エリアの黒いコマ、そしてスタート地点にある白い移動先をタップします。',
     },
   },
   // Engel: bei Tac-With-Bug wählt man die Kugel des anderen im Vorfeld und dann sein Startfeld.
@@ -130,6 +136,7 @@ export const anpassungen: Record<string, Felder> = {
       da: 'Vælg englen. Den næste spiller (Blå) tvinges til at tage en kugle ud. Tryk på en blå kugle i Blås bo og derefter på Blås startfelt.',
       tr: 'Meleği seç. Sıradaki oyuncu (Mavi) bir bilye çıkarmak zorunda. Bunun için Mavinin yuvasındaki mavi bir bilyeye, sonra Mavinin çıkış alanına dokun.',
       pt: 'Escolha o Anjo. O próximo jogador (Azul) é obrigado a tirar uma bolinha. Para isso, toque numa bolinha azul da base do Azul e depois no espaço de saída do Azul.',
+      ja: '天使を選びます。次のプレイヤー（青）は強制的にコマを出すことになります。青の待機エリアにある青いコマをタップし、次に青のスタート地点をタップします。',
     },
   },
   s_f24: {
@@ -147,6 +154,7 @@ export const anpassungen: Record<string, Felder> = {
       da: 'Blå er færdig, så englen går automatisk videre til Rød. Rød skal tage en kugle ud. Tryk på en rød kugle i Røds bo og derefter på Røds startfelt.',
       tr: 'Mavi bitirdi, bu yüzden Melek otomatik olarak Kırmızıya geçer. Kırmızı bir bilye çıkarmak zorunda. Bunun için Kırmızının yuvasındaki kırmızı bir bilyeye, sonra Kırmızının çıkış alanına dokun.',
       pt: 'O Azul já terminou, então o Anjo passa automaticamente para o Vermelho. O Vermelho precisa tirar uma bolinha. Para isso, toque numa bolinha vermelha da base do Vermelho e depois no espaço de saída do Vermelho.',
+      ja: '青はあがっているので、天使の効果は自動で赤に回ります。赤はコマを出さなければなりません。赤の待機エリアにある赤いコマをタップし、次に赤のスタート地点をタップします。',
     },
   },
   // TAC kopiert die 8: bei Tac-With-Bug gibt es keinen Knopf „Laufen“, man zieht direkt über die Projektion.
@@ -165,6 +173,7 @@ export const anpassungen: Record<string, Felder> = {
       da: "Spil TAC for at kopiere 8'eren. Tryk så på din sorte kugle og derefter på projektionen, 8 felter længere fremme på felt 18.",
       tr: "8'i kopyalamak için TAC oyna. Sonra siyah bilyene, ardından 8 alan ilerideki 18. alandaki projeksiyona dokun.",
       pt: 'Jogue o TAC para copiar o 8. Depois toque na sua bolinha preta e em seguida na projeção, 8 espaços adiante, no espaço 18.',
+      ja: 'TACを出して8をコピーします。次に黒いコマをタップし、8マス先の18マス目にある移動先をタップします。',
     },
   },
   s_e12: {
@@ -182,6 +191,7 @@ export const anpassungen: Record<string, Felder> = {
       da: 'TAC er dit eneste kort, og det kan spilles, så du skal spille det! TAC overtager englen: Tryk på TAC, så på en blå kugle i Blås bo og derefter på Blås startfelt. Desværre dårligt for dig: Din kugle går tilbage til boet, og Blå (den næste spiller) kommer ud. Nogle gange skader TAC ens eget hold.',
       tr: "TAC tek kartın ve oynanabilir, bu yüzden oynamak zorundasın! TAC Meleği devralır: TAC'a, sonra Mavinin yuvasındaki mavi bir bilyeye, ardından Mavinin çıkış alanına dokun. Ne yazık ki senin için kötü: Bilyen yuvaya döner ve Mavi (sıradaki oyuncu) çıkar. Bazen TAC kendi takımına zarar verir.",
       pt: 'O TAC é sua única carta e é jogável, então você precisa jogá-lo! O TAC assume o Anjo: toque no TAC, depois numa bolinha azul da base do Azul e em seguida no espaço de saída do Azul. Infelizmente é ruim para você: sua bolinha volta para a base e o Azul (o próximo jogador) sai. Às vezes o TAC prejudica a própria equipe.',
+      ja: 'TACが唯一のカードで出せるので、出さなければなりません！TACは天使を乗っ取ります：TACをタップし、次に青の待機エリアにある青いコマ、そして青のスタート地点をタップします。残念ながらあなたには不利です。あなたのコマは待機エリアに戻り、青（次のプレイヤー）のコマが出ます。TACが自分のチームに不利になることもあるのです。',
     },
   },
   // Blau hat nur den TAC: nach dem Narren hast du keine andere Karte und musst ihn spielen.
@@ -201,6 +211,7 @@ export const anpassungen: Record<string, Felder> = {
       da: 'Spil narren. Alle giver deres kort videre. Gennem byttet får du Blås eneste kort, et TAC. Brug det til at fortryde det sidste træk før narren!',
       tr: "Soytarıyı oyna. Herkes kartlarını devreder. Takas sayesinde Mavinin tek kartını, bir TAC'ı alırsın. Soytarıdan önceki son hamleyi geri almak için onu kullan!",
       pt: 'Jogue o Bobo. Todos passam suas cartas adiante. Na troca você recebe a única carta do Azul, um TAC. Use-o para desfazer a última jogada antes do Bobo!',
+      ja: '道化を出します。全員が手札を渡します。受け渡しで青の唯一のカードであるTACを受け取ります。それを使って、道化の前の最後の手を取り消しましょう！',
     },
   },
   // Teufel + TAC: in der Aufgabe sagen, dass Rot deinen TAC gespielt hat.
@@ -219,6 +230,7 @@ export const anpassungen: Record<string, Felder> = {
       da: 'Rød spillede djævelen og derefter TAC fra din hånd (Sort). Derfor må du nu spille for Blå: Spil et af Blås kort!',
       tr: "Kırmızı Şeytanı, ardından senin elinden (Siyah) TAC'ı oynadı. Bu yüzden artık Mavi için oynayabilirsin: Mavinin bir kartını oyna!",
       pt: 'O Vermelho jogou o Diabo e depois o TAC da sua mão (Preto). Por isso agora você pode jogar pelo Azul: jogue uma carta do Azul!',
+      ja: '赤が悪魔を出し、そのあとあなた（黒）の手札からTACを出しました。これで今度はあなたが青の代わりにプレイできます。青のカードを1枚出しましょう！',
     },
   },
   // Vier TACs: die 13 ist im ersten Teil gespielt, danach bleibt nur der TAC.
@@ -244,6 +256,7 @@ export const anpassungen: Record<string, Felder> = {
       da: "Rød står på felt 51, tre felter før sit startfelt. Med 4'eren baglæns ville Rød gå direkte ind i hjemmet. Spil 5'eren (45 → 50) for at stille dig lige bag Rød. Så blokerer du −4! 2'eren hjælper ikke: På felt 47 står du ikke mellem Rød og dens hjem.",
       tr: "Kırmızı 51. alanda, çıkış alanından üç alan önce. 4 geri ile Kırmızı doğrudan eve girerdi. Kırmızının hemen arkasına geçmek için 5'i oyna (45 → 50). Böylece −4'ü engellersin! 2 işe yaramaz: 47. alanda Kırmızı ile evi arasında değilsin.",
       pt: 'O Vermelho está no espaço 51, três espaços antes do espaço de saída dele. Com o 4 para trás, o Vermelho entraria direto na casa. Jogue o 5 (45 → 50) para ficar logo atrás do Vermelho. Assim você bloqueia o -4! O 2 não ajuda: no espaço 47 você não fica entre o Vermelho e a casa dele.',
+      ja: '赤は51マス目、自分のスタート地点の3マス手前にいます。4で後ろに進めば、赤はそのままゴールに入れてしまいます。5を出して（45 → 50）赤のすぐ後ろに陣取りましょう。これで−4をブロックできます！2では役に立ちません。47マス目では赤とそのゴールのあいだに入れないからです。',
     },
   },
   s_g12a: {
@@ -261,6 +274,7 @@ export const anpassungen: Record<string, Felder> = {
       da: "Kortene byttes. Den, der har en 1 eller 13, kan komme ud. Det kan du se på 13'eren blandt de skjulte kort: Der vises altid kun en 13, uanset om de har en 1 eller en 13. Hvor mange spillere kan komme ud?",
       tr: "Kartlar değiştiriliyor. 1 ya da 13'ü olan çıkabilir. Bunu kapalı kartları arasındaki 13'ten anlarsın: Elinde 1 de olsa 13 de olsa her zaman yalnızca 13 gösterilir. Kaç oyuncu çıkabilir?",
       pt: 'As cartas são trocadas. Quem tem um 1 ou um 13 pode sair. Você vê isso pelo 13 nas cartas viradas para baixo do jogador: sempre aparece só um 13, não importa se ele tem um 1 ou um 13. Quantos jogadores podem sair?',
+      ja: 'カードを交換しています。1か13を持っている人はコマを出せます。それは伏せられたカードの中の13でわかります。1と13のどちらを持っていても、表示されるのは常に13だけです。コマを出せるのは何人？',
     },
     tipp: {
       de: 'Schau auf die verdeckten Karten der anderen neben ihren Namen. Bei Grün und Rot ist eine 13 zu sehen, bei Blau nicht. Grün hat eigentlich eine 1, angezeigt wird trotzdem die 13. Deine eigenen Karten siehst du offen: Hast du eine 1 oder 13?',
@@ -276,6 +290,7 @@ export const anpassungen: Record<string, Felder> = {
       da: "Se på de andres skjulte kort ved siden af deres navne. Hos Grøn og Rød ses en 13, hos Blå ikke. Grøn har faktisk en 1, men 13'eren vises alligevel. Dine egne kort ser du åbent: Har du en 1 eller 13?",
       tr: "Diğerlerinin isimlerinin yanındaki kapalı kartlarına bak. Yeşilde ve Kırmızıda bir 13 görünüyor, Mavide görünmüyor. Yeşilin aslında 1'i var ama yine de 13 gösteriliyor. Kendi kartlarını açık görürsün: Sende 1 ya da 13 var mı?",
       pt: 'Olhe as cartas viradas para baixo dos outros ao lado dos nomes. No Verde e no Vermelho aparece um 13, no Azul não. Na verdade o Verde tem um 1, mas mesmo assim aparece o 13. Suas próprias cartas você vê abertas: você tem um 1 ou um 13?',
+      ja: '名前の横にある、ほかのプレイヤーの伏せられたカードを見てください。緑と赤には13が表示されていて、青にはありません。緑が実際に持っているのは1ですが、それでも13が表示されます。自分のカードは表向きで見えます。あなたは1か13を持っていますか？',
     },
     erfolg: {
       de: 'Richtig! Bei Grün und Rot ist die 13 zu sehen, auch wenn Grün nur eine 1 hat. Du und Blau habt keine. Also können 2 Spieler raus.',
@@ -291,6 +306,7 @@ export const anpassungen: Record<string, Felder> = {
       da: "Rigtigt! Hos Grøn og Rød ses 13'eren, selvom Grøn kun har en 1. Du og Blå har ingen. Altså kan 2 spillere komme ud.",
       tr: "Doğru! Yeşil yalnızca 1'e sahip olsa da Yeşilde ve Kırmızıda 13 görünüyor. Sende ve Mavide yok. Yani 2 oyuncu çıkabilir.",
       pt: 'Correto! No Verde e no Vermelho aparece o 13, mesmo que o Verde só tenha um 1. Você e o Azul não têm nenhum. Então 2 jogadores podem sair.',
+      ja: '正解！緑が持っているのは1だけですが、緑と赤には13が表示されています。あなたと青は持っていません。つまり、コマを出せるのは2人です。',
     },
   },
   s_g12c: {
@@ -308,6 +324,7 @@ export const anpassungen: Record<string, Felder> = {
       da: 'Hvem starter?',
       tr: 'Kim başlar?',
       pt: 'Quem começa?',
+      ja: '誰から始める？',
     },
     aufgabe: {
       de: 'Die Karten sind gerade gegeben. Wer fängt diese Runde an?',
@@ -323,6 +340,7 @@ export const anpassungen: Record<string, Felder> = {
       da: 'Kortene er lige blevet givet. Hvem starter denne runde?',
       tr: 'Kartlar az önce dağıtıldı. Bu turu kim başlatıyor?',
       pt: 'As cartas acabaram de ser distribuídas. Quem começa esta rodada?',
+      ja: 'カードが配られたところです。このラウンドは誰から始めますか？',
     },
     tipp: {
       de: 'Wer am Zug ist, bei dem steht die oberste verdeckte Karte schräg. Zu Beginn der Runde ist das der Spieler nach dem Geber. Der Kartenstapel liegt beim Geber.',
@@ -338,6 +356,7 @@ export const anpassungen: Record<string, Felder> = {
       da: 'Den, der er i tur, har sit øverste skjulte kort på skrå. I starten af runden er det spilleren efter giveren. Bunken ligger hos giveren.',
       tr: 'Sırası gelen oyuncunun en üstteki kapalı kartı eğik durur. Tur başında bu, dağıtandan sonraki oyuncudur. Deste dağıtanın yanındadır.',
       pt: 'Quem está na vez tem a carta de cima, virada para baixo, inclinada. No começo da rodada é o jogador depois de quem deu as cartas. O baralho fica com quem deu as cartas.',
+      ja: '手番のプレイヤーは、伏せられたカードのいちばん上が傾いています。ラウンドの最初は、配った人の次のプレイヤーです。山札は配った人の横にあります。',
     },
     erfolg: {
       de: 'Richtig! Bei Rot steht die oberste Karte schräg: Rot fängt an. Gegeben hat Grün, dort liegt der Stapel.',
@@ -353,6 +372,7 @@ export const anpassungen: Record<string, Felder> = {
       da: 'Rigtigt! Hos Rød står det øverste kort på skrå: Rød starter. Grøn gav, der ligger bunken.',
       tr: 'Doğru! Kırmızıda en üstteki kart eğik: Kırmızı başlar. Yeşil dağıttı, deste orada.',
       pt: 'Correto! No Vermelho a carta de cima está inclinada: o Vermelho começa. Quem deu as cartas foi o Verde, o baralho está lá.',
+      ja: '正解！いちばん上のカードが傾いているのは赤なので、赤から始めます。配ったのは緑で、山札はそこにあります。',
     },
   },
 }
@@ -386,6 +406,7 @@ const lektionsAnpassungen: Record<string, Partial<Record<'text', Text>>> = {
       da: 'Til TAC hører et rundt spillebræt, 16 glaskugler i 4 forskellige farver (4 kugler i hver farve) og i alt 104 spillekort. Hver farve har sit eget område på brættet. Med kortene bestemmer du, hvor langt og i hvilken retning du flytter dine kugler. I alle vejledninger spiller du med de sorte kugler.',
       tr: 'TAC oyununda yuvarlak bir oyun tahtası, 4 farklı renkte 16 cam bilye (her renkten 4 bilye) ve toplam 104 oyun kartı bulunur. Her rengin tahtada kendi bölgesi vardır. Kartlarla bilyelerini ne kadar ve hangi yöne ilerleteceğini belirlersin. Tüm eğitimlerde siyah bilyelerle oynarsın.',
       pt: 'O jogo TAC tem um tabuleiro redondo, 16 bolinhas de vidro em 4 cores diferentes (4 bolinhas de cada cor) e 104 cartas no total. Cada cor tem sua própria área no tabuleiro. Com as cartas você decide até onde e em que direção move suas bolinhas. Em todos os tutoriais você joga com as bolinhas pretas.',
+      ja: 'TACには、丸い盤、4色のガラス製のコマ16個（1色につき4個）、そして全部で104枚のカードが入っています。盤上では色ごとに自分のエリアがあります。カードで、コマをどれだけ、どの方向に動かすかを決めます。チュートリアルではずっと黒のコマでプレイします。',
     },
   },
   // Teufel und TAC: Rot spielt erst den Teufel, dann aus deiner Hand den TAC, erst dadurch spielst du für Blau.
@@ -404,6 +425,7 @@ const lektionsAnpassungen: Record<string, Partial<Record<'text', Text>>> = {
       da: 'Specialregel: Rød spiller djævelen. Så må Rød spille et kort fra din hånd for dig og vælger dit TAC. TAC fortryder djævelen og vender den om: Nu må du spille djævelen for Røds holdmakker Blå. Du vælger et kort fra Blås hånd og spiller det for Blå. En sjælden, men stærk vending!',
       tr: "Özel kural: Kırmızı Şeytanı oynar. Böylece Kırmızı senin elinden bir kartı senin için oynayabilir ve senin TAC'ını seçer. TAC Şeytanı geri alır ve tersine çevirir: Artık Kırmızının takım arkadaşı Mavi için Şeytanı oynayabilirsin. Mavinin elinden bir kart seçip onu Mavi için oynarsın. Nadir ama güçlü bir dönüş!",
       pt: 'Regra especial: o Vermelho joga o Diabo. Com isso o Vermelho pode jogar uma carta da sua mão por você e escolhe o seu TAC. O TAC desfaz o Diabo e o vira ao contrário: agora você pode jogar o Diabo pelo Azul, parceiro do Vermelho. Você escolhe uma carta da mão do Azul e a joga por ele. Uma virada rara, mas poderosa!',
+      ja: '特別ルール：赤が悪魔を出します。これで赤はあなたの手札からカードを1枚選んであなたの代わりに出せるようになり、赤はあなたのTACを選びます。そのTACが悪魔を取り消して形勢を逆転させます。今度はあなたが、赤のチームメイトである青に対して悪魔を使えます。青の手札からカードを1枚選び、青の代わりに出します。めったにないけれど強力などんでん返しです！',
     },
   },
   a03c: {
@@ -421,6 +443,7 @@ const lektionsAnpassungen: Record<string, Partial<Record<'text', Text>>> = {
       da: 'Hvis du har flere kugler på brættet, bestemmer du, hvilken der rykker. Tryk på et kort, så på den sorte kugle, der skal rykke, og derefter på projektionen.',
       tr: 'Tahtada birden fazla bilyen varsa hangisinin ilerleyeceğine sen karar verirsin. Bir karta, sonra ilerlemesi gereken siyah bilyeye, ardından projeksiyona dokun.',
       pt: 'Quando você tem várias bolinhas no tabuleiro, você decide qual anda. Toque numa carta, depois na bolinha preta que deve andar e em seguida na projeção.',
+      ja: '盤上にコマが複数あるときは、どれを動かすかを自分で決めます。カードをタップし、次に動かしたい黒いコマ、そして移動先をタップします。',
     },
   },
 }
